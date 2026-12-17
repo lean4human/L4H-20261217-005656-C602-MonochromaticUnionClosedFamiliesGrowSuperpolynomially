@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-005656-C602-MonochromaticUnionClosedFamiliesGrowSuperpolynomially",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "874c6a8093695eebedcc1c9f9f9ed7d84a2c84190ac771ea7b475f2b23413862",
+      "source": {
+        "revision": "eb87a5f88fcffb5cc5a3df236fbf29a6078ce0b6",
+        "path": "README.md",
+        "sha256": "6da3ed7bf74111e11ac694ff0646d95e7aeface6d16aa9e4b17a43d96dd455e6",
+        "authors": [
+          "Paul Erdős",
+          "Stanislaw Ulam"
+        ],
+        "locator": "Section 6, printed page 39, first Erdős–Ulam paragraph, lower-growth conjecture beginning “Here we conjecture”.",
+        "prior_credit": "Paul Erdős and Stanislaw Ulam posed the conjecture. Deep Bhattacharjee, Priyabrata Mandal, and Ushashi Bhattacharya proved the growth comparison in Corollary 1.3 of their 2026 preprint. Mira Leung’s formal proof in Palomar also establishes this comparison as a conjunct."
+      },
+      "reading": {
+        "en": {
+          "statement": "Is it true that for every real $c$ there is a threshold $n_0\\in\\mathbb N$, which may depend on $c$, such that every natural number $n>n_0$ satisfies\n$$F(n)>n^c\\,?$$",
+          "title": "Erdős–Ulam conjecture on superpolynomial growth of monochromatic union-closed families",
+          "value": "The statement isolates the lower-growth conjecture and fixes the quantifier over all real exponents and the strict eventual inequality."
+        },
+        "zh": {
+          "statement": "是否对每个实数 $c$ 都存在可依赖于 $c$ 的阈值 $n_0\\in\\mathbb N$，使得每个满足 $n>n_0$ 的自然数 $n$ 都有\n$$F(n)>n^c\\,?$$",
+          "title": "Erdős–Ulam 猜想：单色并封闭集族的超多项式下界",
+          "value": "该命题单独刻画增长下界猜想，明确所有实指数的量词以及最终成立的严格不等式。"
+        }
+      }
+    }
+  }
 }
